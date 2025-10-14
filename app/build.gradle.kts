@@ -17,13 +17,13 @@ android {
 
     namespace = "com.justai.aimybox.assistant"
 
-    compileSdk = 33
+    compileSdk = 32
 
     defaultConfig {
         applicationId = "com.justai.aimybox.assistant"
 
         minSdk = 21
-        targetSdk = 33
+        targetSdk = 32
 
         versionName = aimyboxVersion
         versionCode = 1
